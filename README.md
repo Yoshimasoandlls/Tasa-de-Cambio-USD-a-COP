@@ -29,4 +29,11 @@ El reporte (`Dashboard_Tasas_USD_COP.pbix`) incluye:
 * **Tabla de historial:** Registro detallado extraído desde PostgreSQL.
 
 ## Capturas de pantalla
-* *(Agrega aquí tus imágenes: flujo en n8n, tabla en pgAdmin y dashboard en Power BI)*
+### 1. Flujo ETL en n8n
+![Flujo n8n](C:\Users\michi\OneDrive\Imágenes\Screenshots\Captura de pantalla 2026-12-27 130835.png)
+
+### 2. Registros en PostgreSQL (pgAdmin)
+![Tabla PostgreSQL](C:\Users\michi\OneDrive\Imágenes\Screenshots\Captura de pantalla 2026-12-27 130851.png)
+
+### 3. Dashboard en Power BI
+![Dashboard Power BI](img/powerbi_dashboard.png)

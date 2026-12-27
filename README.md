@@ -28,14 +28,4 @@ El reporte (`Dashboard_Tasas_USD_COP.pbix`) incluye:
 * **Tarjetas KPI:** Valor actual/último, valor máximo registrado y total de registros almacenados.
 * **Tabla de historial:** Registro detallado extraído desde PostgreSQL.
 
-## Capturas de pantalla
-## Capturas de pantalla
 
-### 1. Flujo ETL en n8n
-![Flujo n8n](Captura%20de%20pantalla%202026-12-27%20130835_2.png)
-
-### 2. Registros en PostgreSQL (pgAdmin)
-![Tabla PostgreSQL](Captura%20de%20pantalla%202026-12-27%20130851_2.png)
-
-### 3. Dashboard en Power BI
-![Dashboard Power BI](Captura%20de%20pantalla%202026-12-27%20131924.png)
